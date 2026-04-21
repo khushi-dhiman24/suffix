@@ -5,7 +5,11 @@ const SECRET_KEY = process.env.INVINCIBLE_SECRET_KEY;
 
 const USE_MOCK = !CLIENT_ID || CLIENT_ID === "your_client_id_here";
 
+<<<<<<< HEAD
 // ── Mock responses (mirrors real Invincible API structure)
+=======
+// ── Mock responses (mirrors real Invincible API structure) ──────────────────
+>>>>>>> ce5e6a8e5954e70ac94d4efbaff1c4e8276e6697
 
 function getMockRcV6(vehicleNumber) {
   return {
@@ -115,7 +119,11 @@ function getMockRcBasic(vehicleNumber) {
   };
 }
 
+<<<<<<< HEAD
 // ── Real API call
+=======
+// ── Real API call ───────────────────────────────────────────────────────────
+>>>>>>> ce5e6a8e5954e70ac94d4efbaff1c4e8276e6697
 
 const INVINCIBLE_HEADERS = {
   "Content-Type": "application/json",
@@ -130,8 +138,12 @@ async function callInvincible(url, vehicleNumber, label) {
       headers: INVINCIBLE_HEADERS,
       body: JSON.stringify({ vehicleNumber }),
     });
+<<<<<<< HEAD
     const data = await res.json();                                                      
     
+=======
+    const data = await res.json();
+>>>>>>> ce5e6a8e5954e70ac94d4efbaff1c4e8276e6697
     return {
       key: label,
       label,
@@ -150,7 +162,12 @@ async function callInvincible(url, vehicleNumber, label) {
   }
 }
 
+<<<<<<< HEAD
 // ── Handler
+=======
+// ── Handler ─────────────────────────────────────────────────────────────────
+
+>>>>>>> ce5e6a8e5954e70ac94d4efbaff1c4e8276e6697
 export async function POST(request) {
   const body = await request.json();
   const vehicleNumber = (body.vehicleNumber || "").trim().toUpperCase();
